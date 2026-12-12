@@ -25,7 +25,7 @@ For manual installation, download the repository and copy `custom_components/omn
 
 Enter the URL of your OmniRoute server and an API key that can access `/v1/models`, then create a Conversation agent or AI Task subentry and select a model exposed by that key.
 
-Home Assistant must be able to reach the configured URL directly. For a different OmniRoute server, replace the default URL with that server's base URL; `/v1` is appended if omitted.
+Home Assistant must be able to reach the configured URL directly. The `/v1` path is appended if omitted.
 
 ## Requirements
 
