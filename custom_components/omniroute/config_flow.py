@@ -31,7 +31,6 @@ from homeassistant.helpers.selector import (
 
 from .const import (
     CONF_PROMPT,
-    DEFAULT_URL,
     DOMAIN,
     PLACEHOLDER_API_KEY,
     RECOMMENDED_CONVERSATION_OPTIONS,
@@ -124,7 +123,7 @@ class OmniRouteConfigFlow(ConfigFlow, domain=DOMAIN):
             step_id="user",
             data_schema=vol.Schema(
                 {
-                    vol.Required(CONF_URL, default=DEFAULT_URL): str,
+                    vol.Required(CONF_URL): str,
                     vol.Required(CONF_API_KEY): str,
                 }
             ),
