@@ -16,7 +16,7 @@
         },
         "data_description": {
           "api_key": "OmniRoute API key or virtual key used to authenticate requests.",
-          "url": "OmniRoute OpenAI-compatible API base URL. Defaults to the Skilled Logix endpoint."
+                    "url": "OpenAI-compatible API base URL for your OmniRoute server."
         }
       }
     }
