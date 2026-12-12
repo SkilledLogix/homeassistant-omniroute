@@ -10,9 +10,9 @@
   "dependencies": [
     "conversation"
   ],
-  "documentation": "https://git.skilledlogix.com/skilledlogix/homeassistant-omniroute",
+  "documentation": "https://github.com/SkilledLogix/homeassistant-omniroute",
   "integration_type": "service",
-  "issue_tracker": "https://git.skilledlogix.com/skilledlogix/homeassistant-omniroute/issues",
+  "issue_tracker": "https://github.com/SkilledLogix/homeassistant-omniroute/issues",
   "iot_class": "cloud_polling",
   "requirements": [
     "openai>=1.99.2"
