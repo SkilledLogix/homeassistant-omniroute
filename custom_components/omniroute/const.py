@@ -6,7 +6,6 @@ from homeassistant.const import CONF_LLM_HASS_API, CONF_PROMPT
 from homeassistant.helpers import llm
 
 DOMAIN = "omniroute"
-DEFAULT_URL = "https://omniroute.thefordestate.com/v1"
 LOGGER = logging.getLogger(__package__)
 
 # OmniRoute proxies may run without authentication. The OpenAI client requires a
