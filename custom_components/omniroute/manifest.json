@@ -1,0 +1,21 @@
+{
+  "domain": "omniroute",
+  "name": "OmniRoute",
+  "after_dependencies": [
+    "assist_pipeline",
+    "intent"
+  ],
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": [
+    "conversation"
+  ],
+  "documentation": "https://git.skilledlogix.com/skilledlogix/homeassistant-omniroute",
+  "integration_type": "service",
+  "issue_tracker": "https://git.skilledlogix.com/skilledlogix/homeassistant-omniroute/issues",
+  "iot_class": "cloud_polling",
+  "requirements": [
+    "openai>=1.99.2"
+  ],
+  "version": "0.1.0"
+}
